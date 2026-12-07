@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tecno Tarot TV (preview local)</title>
+    <link rel="stylesheet" href="receiver.css" />
+    <!--
+      Local preview of the receiver (t2313), no Cast device and no Cast SDK: it feeds receiver.js the same messages the
+      phone sends. Open in Chrome at 1920 x 1080 (or headless: chrome --headless --screenshot --window-size=1920,1080).
+      Query parameters:
+        layout = cardReading (default) | card | spread | idle
+        lang   = pt-BR (default) | en | ar | he ... (ar and he are right-to-left)
+        count  = cards in the spread (default 3)
+        img    = comma-separated card images (any URL, file:// included). Without it, drawn placeholder cards.
+        text   = reading paragraphs separated by |
+    -->
+  </head>
+  <body>
+    <div id="stage"></div>
+    <script src="receiver.js"></script>
+    <script>
+      (function () {
+        'use strict';
+        var params = new URLSearchParams(location.search);
+        var layout = params.get('layout') || 'cardReading';
+        var lang = params.get('lang') || 'pt-BR';
+        var count = Math.max(1, parseInt(params.get('count') || '3', 10));
+        var urls = (params.get('img') || '').split(',').filter(Boolean);
+        var samples = {
+          'pt-BR': [
+            'O Louco abre o caminho: um passo à frente sem garantia, com a leveza de quem confia no que ainda não vê.',
+            'Hoje a carta pede começo, curiosidade e coragem para errar. O que parece imprudência pode ser a liberdade que faltava.',
+            'Leve pouco na bagagem. O que importa cabe no gesto de seguir.',
+          ],
+          en: [
+            'The Fool opens the way: a step forward with no guarantee, with the lightness of someone who trusts what is not yet seen.',
+            'Today the card asks for a beginning, curiosity and the courage to get it wrong.',
+          ],
+        };
+        var reading = params.get('text') ? params.get('text').split('|') : samples[lang] || samples.en;
+        var rtl = /^(ar|he)(-|$)/.test(lang);
+        var cards = layout === 'card' ? 1 : layout === 'cardReading' ? Math.min(count, params.get('count') ? count : 1) : count;
+
+        function placeholder(index) {
+          var svg =
+            '<svg xmlns="http://www.w3.org/2000/svg" width="700" height="1200" viewBox="0 0 700 1200">' +
+            '<rect x="6" y="6" width="688" height="1188" rx="36" fill="#1c1644" stroke="#ffc14d" stroke-width="12"/>' +
+            '<rect x="60" y="40" width="580" height="90" rx="14" fill="#ffc14d"/>' +
+            '<text x="350" y="104" font-family="Georgia" font-size="56" text-anchor="middle" fill="#120e30">' + (index === 0 ? '0' : String(index)) + '</text>' +
+            '<circle cx="350" cy="600" r="210" fill="none" stroke="#ffc14d" stroke-width="8"/>' +
+            '<circle cx="350" cy="600" r="120" fill="#ffc14d" opacity="0.85"/>' +
+            '<rect x="60" y="1070" width="580" height="90" rx="14" fill="#ffc14d"/>' +
+            '<text x="350" y="1132" font-family="Georgia" font-size="48" text-anchor="middle" fill="#120e30">Carta ' + (index + 1) + '</text>' +
+            '</svg>';
+          return btoa(unescape(encodeURIComponent(svg)));
+        }
+
+        var cardMessages = [];
+        for (var i = 0; i < cards; i++) {
+          var id = 'preview:' + i + ':' + lang;
+          if (urls.length) {
+            TarotTv.putImage(id, urls[i % urls.length]);
+          } else {
+            // The same chunked path the phone uses (small chunks on purpose, to exercise the reassembly).
+            var data = placeholder(i);
+            var size = 2000;
+            var parts = Math.ceil(data.length / size);
+            for (var p = 0; p < parts; p++) {
+              TarotTv.receive({ type: 'image', v: 1, id: id, mime: 'image/svg+xml', index: p, count: parts, data: data.slice(p * size, (p + 1) * size) });
+            }
+          }
+          cardMessages.push({ image: id, name: 'Carta ' + (i + 1), position: 'Posição ' + (i + 1) });
+        }
+
+        var state = layout === 'idle' ? 'idle' : layout === 'cardReading' ? 'reading' : layout === 'spread' ? 'spread' : 'card';
+        TarotTv.receive({
+          type: 'stage',
+          v: 1,
+          seq: 1,
+          state: state,
+          layout: layout === 'cardReading' ? 'cardReading' : 'card',
+          locale: lang,
+          rtl: rtl,
+          veilOpacity: 1,
+          cards: state === 'idle' ? [] : cardMessages,
+          reading: layout === 'cardReading' ? reading : [],
+        });
+      })();
+    </script>
+  </body>
+</html>
