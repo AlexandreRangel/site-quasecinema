@@ -1,0 +1,105 @@
+/* Tecno Tarot Modo TV receiver (t2313). 16:9 TV, navy like the app (AppTheme.navy / iOS launchNavy). */
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #120e30;
+  color: #120e30;
+  cursor: none;
+}
+
+#stage {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  flex-direction: row;
+  /* The phone sends the TV veil token (solid white, 1.0): the 0.87 veil of the phone never applies here. */
+  --veil: 1;
+}
+
+.idle {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.idle img {
+  height: 50vh;
+  width: auto;
+}
+
+/* Overscan margin: TVs still crop the edges. */
+.cards {
+  flex: 1 1 0;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 4vh 3vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.card {
+  flex: 0 0 auto;
+}
+
+/* Never darkened: no overlay, no filter, no opacity on the art. */
+.card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none;
+  opacity: 1;
+}
+
+.card.waiting {
+  border-radius: 2vh;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* Layout B: the reading on the right half (left in right-to-left languages, by the flex direction). */
+.panel {
+  flex: 1 1 0;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 7vh 4.5vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  background: rgba(255, 255, 255, var(--veil));
+}
+
+.reading {
+  font-family: Literata, Georgia, "Noto Serif", "Noto Sans", serif;
+  line-height: 1.32;
+  color: #120e30;
+}
+
+.reading p {
+  margin: 0 0 0.6em;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.reading p:last-child {
+  margin-bottom: 0;
+}
+
+[dir="rtl"] .reading p {
+  text-align: right;
+}
