@@ -1,0 +1,1 @@
+var e=`qda.transcriptionApiKey`;function t(){try{return localStorage.getItem(e)??``}catch{return``}}function n(t){try{t.trim()?localStorage.setItem(e,t.trim()):localStorage.removeItem(e)}catch{}}export{n,t};

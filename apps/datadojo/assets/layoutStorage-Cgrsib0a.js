@@ -1,0 +1,1 @@
+var e=`qda.split-layouts`;function t(){try{let t=localStorage.getItem(e);return t?JSON.parse(t):{}}catch{return{}}}function n(e,n){let r=t()[e];return!r||r.panes.length!==n?null:r}function r(n,r){try{let i=t();i[n]=r,localStorage.setItem(e,JSON.stringify(i))}catch{}}function i(e,t,n){return Math.min(n,Math.max(t,e))}export{n,r,i as t};
