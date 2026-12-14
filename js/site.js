@@ -111,6 +111,10 @@
     var title = document.getElementById('obra-titulo');
     var desc = document.getElementById('obra-desc');
     var link = document.getElementById('obra-link');
+    var linkPt = link.querySelector('[data-l="pt"]');
+    var linkEn = link.querySelector('[data-l="en"]');
+    var linkPtDefault = linkPt ? linkPt.textContent : '';
+    var linkEnDefault = linkEn ? linkEn.textContent : '';
     var lastTrigger = null;
 
     function fill(card) {
@@ -131,6 +135,9 @@
       desc.innerHTML = d ? d.innerHTML : '';
       var a = card.querySelector('a.work-link[href]');
       if (a) link.href = a.href;
+      // Rótulo opcional do botão (ex.: link para vídeo); senão, o padrão
+      if (linkPt) linkPt.textContent = (a && a.getAttribute('data-dialog-pt')) || linkPtDefault;
+      if (linkEn) linkEn.textContent = (a && a.getAttribute('data-dialog-en')) || linkEnDefault;
     }
 
     document.querySelectorAll('[data-obra]').forEach(function (btn) {
