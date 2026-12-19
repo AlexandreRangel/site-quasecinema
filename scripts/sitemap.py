@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://quasecinema.org"
 # Ordem: home primeiro, depois as páginas internas. 404.html é noindex: fica fora.
-PAGES = ["index.html", "sobre.html", "trabalhos.html", "suporte.html", "privacidade.html"]
+PAGES = ["index.html", "sobre.html", "trabalhos.html", "tecno-tarot.html", "suporte.html", "privacidade.html"]
 
 
 def last_commit_date(path: Path) -> str:
