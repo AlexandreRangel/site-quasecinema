@@ -31,10 +31,16 @@ def last_commit_date(path: Path) -> str:
 def build() -> str:
     """XML do sitemap com uma <url> por página."""
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
-             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for name in PAGES:
         loc = SITE + "/" if name == "index.html" else f"{SITE}/{name}"
-        lines.append(f"  <url><loc>{loc}</loc><lastmod>{last_commit_date(ROOT / name)}</lastmod></url>")
+        en = f"{SITE}/en/" + ("" if name == "index.html" else name)
+        mod = last_commit_date(ROOT / name)
+        alts = (f'<xhtml:link rel="alternate" hreflang="pt-BR" href="{loc}"/>'
+                f'<xhtml:link rel="alternate" hreflang="en" href="{en}"/>'
+                f'<xhtml:link rel="alternate" hreflang="x-default" href="{loc}"/>')
+        lines.append(f"  <url><loc>{loc}</loc><lastmod>{mod}</lastmod>{alts}</url>")
+        lines.append(f"  <url><loc>{en}</loc><lastmod>{mod}</lastmod>{alts}</url>")
     lines.append("</urlset>")
     return "\r\n".join(lines) + "\r\n"
 

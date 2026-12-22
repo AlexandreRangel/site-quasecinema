@@ -67,7 +67,7 @@
       '<button type="button" class="btn consent-accept">' + t.accept + '</button>' +
       '<button type="button" class="btn consent-decline">' + t.decline + '</button>' +
       '<a class="consent-policy" href="' +
-      (lang === 'en' ? 'privacidade.html?lang=en' : 'privacidade.html') +
+      (lang === 'en' ? (/\/en\//.test(location.pathname) ? '' : 'en/') + 'privacidade.html' : 'privacidade.html') +
       '">' + t.policy + '</a>' +
       '</div>';
 

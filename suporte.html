@@ -14,7 +14,7 @@
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="css/site.css">
-  <script>if(/[?&]lang=en(&|$)/.test(location.search)){document.documentElement.classList.add('en');document.documentElement.lang='en';}</script>
+  <script>(function(){var q=location.search;if(/[?&]lang=en(&|$)/.test(q)){var p=location.pathname;if(!/\/en(\/|$)/.test(p)){var d=p.replace(/[^\/]*$/,'');var f=p.slice(d.length);if(!f||f.indexOf('.')<0)f='index.html';var s=q.replace(/([?&])lang=en(&|$)/,'$1').replace(/[?&]$/,'');location.replace(d+'en/'+f+s+location.hash);}}})();</script>
   <script src="js/site.js" defer></script>
   <script src="js/analytics.js" defer></script>
   <meta property="og:site_name" content="Quase-Cinema Lab">
@@ -29,7 +29,7 @@
   <meta name="twitter:description" content="Suporte aos apps da Quase-Cinema Lab, incluindo o Tecno Tarot. Contato: rangel@quasecinema.org.">
   <meta name="twitter:image" content="https://quasecinema.org/assets/og-image.png">
   <link rel="alternate" hreflang="pt-BR" href="https://quasecinema.org/suporte.html">
-  <link rel="alternate" hreflang="en" href="https://quasecinema.org/suporte.html?lang=en">
+  <link rel="alternate" hreflang="en" href="https://quasecinema.org/en/suporte.html">
   <link rel="alternate" hreflang="x-default" href="https://quasecinema.org/suporte.html">
   <script type="application/ld+json">
 {
@@ -126,13 +126,16 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><img src="assets/logo-header-dark.png" alt="Quase-Cinema Lab" width="480" height="160"></a>
-      <nav class="nav" aria-label="Principal / Main">
-        <a href="index.html"><span data-l="pt">Início</span><span data-l="en">Home</span></a>
-        <a href="sobre.html"><span data-l="pt">Sobre</span><span data-l="en">About</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="nav-toggle-icon" aria-hidden="true"></span><span data-l="pt">Menu</span><span data-l="en">Menu</span>
+      </button>
+      <nav class="nav" id="menu-principal" aria-label="Principal / Main">
+        <a href="index.html#servicos"><span data-l="pt">Serviços</span><span data-l="en">Services</span></a>
+        <a href="index.html#software"><span data-l="pt">Software</span><span data-l="en">Software</span></a>
+        <a href="index.html#formacao"><span data-l="pt">Formação</span><span data-l="en">Training</span></a>
         <a href="trabalhos.html"><span data-l="pt">Projetos</span><span data-l="en">Projects</span></a>
-        <a href="suporte.html" aria-current="page"><span data-l="pt">Suporte</span><span data-l="en">Support</span></a>
-        <a href="privacidade.html"><span data-l="pt">Privacidade</span><span data-l="en">Privacy</span></a>
-        <a class="lang" href="?lang=en" data-lang-switch><span data-l="pt" aria-label="Switch to English">EN</span><span data-l="en" aria-label="Mudar para português">PT</span></a>
+        <a href="sobre.html"><span data-l="pt">Sobre</span><span data-l="en">About</span></a>
+        <a class="lang" href="en/suporte.html" data-lang-switch><span data-l="pt" aria-label="Switch to English">EN</span><span data-l="en" aria-label="Mudar para português">PT</span></a>
       </nav>
     </div>
   </header>
@@ -185,7 +188,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <p>&copy; <span data-year>2026</span> Quase-Cinema Lab LTDA &middot; CNPJ 17.271.857/0001-49 &middot; Brasília/DF</p>
-      <p><a href="https://quasecinema.org">quasecinema.org</a> &middot; <a href="https://alexandrerangel.art.br" target="_blank" rel="noopener">alexandrerangel.art.br</a> &middot; <a href="mailto:rangel@quasecinema.org">rangel@quasecinema.org</a> &middot; <a href="privacidade.html"><span data-l="pt">Privacidade</span><span data-l="en">Privacy</span></a></p>
+      <p><a href="https://quasecinema.org">quasecinema.org</a> &middot; <a href="https://alexandrerangel.art.br" target="_blank" rel="noopener">alexandrerangel.art.br</a> &middot; <a href="mailto:rangel@quasecinema.org">rangel@quasecinema.org</a> &middot; <a href="suporte.html"><span data-l="pt">Suporte</span><span data-l="en">Support</span></a> &middot; <a href="privacidade.html"><span data-l="pt">Privacidade</span><span data-l="en">Privacy</span></a></p>
       <p class="footer-eco">
         <span data-l="pt">Ecossistema: <a href="https://alexandrerangel.art.br/" target="_blank" rel="noopener">alexandrerangel.art.br</a> &middot; <a href="https://tecnotarot.com/pt-br/" target="_blank" rel="noopener">Tecno Tarot (tecnotarot.com)</a> &middot; <a href="https://www.youtube.com/@quasecinemalab" target="_blank" rel="noopener">YouTube @quasecinemalab</a></span>
         <span data-l="en">Ecosystem: <a href="https://alexandrerangel.art.br/en/" target="_blank" rel="noopener">alexandrerangel.art.br</a> &middot; <a href="https://tecnotarot.com/" target="_blank" rel="noopener">Tecno Tarot (tecnotarot.com)</a> &middot; <a href="https://www.youtube.com/@quasecinemalab" target="_blank" rel="noopener">YouTube @quasecinemalab</a></span>

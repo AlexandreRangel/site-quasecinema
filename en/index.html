@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en" class="en" data-title-pt="Quase-Cinema Lab | Arte e Tecnologia" data-title-en="Quase-Cinema Lab | Art and Technology" data-desc-pt="Quase-Cinema Lab: laboratório de Arte e Tecnologia em Brasília. Apps, software sob encomenda e visuais ao vivo." data-desc-en="Quase-Cinema Lab: Art and Technology lab in Brasília, Brazil. Apps, custom software and live visuals.">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quase-Cinema Lab | Art and Technology</title>
+  <meta name="description" content="Quase-Cinema Lab: Art and Technology lab in Brasília, Brazil. Apps, custom software and live visuals.">
+  <meta name="theme-color" content="#0a0b0d">
+  <meta property="og:title" content="Quase-Cinema Lab | Art and Technology">
+  <meta property="og:description" content="Quase-Cinema Lab: Art and Technology lab in Brasília, Brazil. Apps, custom software and live visuals.">
+  <link rel="canonical" href="https://quasecinema.org/en/">
+  <meta property="og:url" content="https://quasecinema.org/en/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/site.css">
+  
+  <script src="../js/site.js" defer></script>
+  <script src="../js/analytics.js" defer></script>
+  <meta property="og:site_name" content="Quase-Cinema Lab">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:image" content="https://quasecinema.org/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quase-Cinema Lab: Arte e Tecnologia em Brasília">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Quase-Cinema Lab | Art and Technology">
+  <meta name="twitter:description" content="Quase-Cinema Lab: Art and Technology lab in Brasília, Brazil. Apps, custom software and live visuals.">
+  <meta name="twitter:image" content="https://quasecinema.org/assets/og-image.png">
+  <link rel="alternate" hreflang="pt-BR" href="https://quasecinema.org/">
+  <link rel="alternate" hreflang="en" href="https://quasecinema.org/en/">
+  <link rel="alternate" hreflang="x-default" href="https://quasecinema.org/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://quasecinema.org/#org",
+      "name": "Quase-Cinema Lab",
+      "legalName": "QUASE CINEMA LAB LTDA",
+      "url": "https://quasecinema.org/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://quasecinema.org/assets/logo-header-dark.png",
+        "width": 480,
+        "height": 160
+      },
+      "image": "https://quasecinema.org/assets/og-image.png",
+      "foundingDate": "2007",
+      "email": "rangel@quasecinema.org",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "SEPN Quadra 515, Bloco E, Salas 116 e 118, Parte U1, Asa Norte",
+        "addressLocality": "Brasília",
+        "addressRegion": "DF",
+        "postalCode": "70770-505",
+        "addressCountry": "BR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Brasil"
+      },
+      "knowsAbout": [
+        "desenvolvimento de software",
+        "programação de software audiovisual",
+        "video mapping",
+        "instalações interativas",
+        "live coding",
+        "aplicativos iOS e Android",
+        "pesquisa e desenvolvimento",
+        "conteúdo multimídia"
+      ],
+      "founder": {
+        "@id": "https://quasecinema.org/#alexandre"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@quasecinemalab"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://quasecinema.org/#alexandre",
+      "name": "Alexandre Rangel",
+      "jobTitle": "Artista multimídia e desenvolvedor de software",
+      "url": "https://alexandrerangel.art.br/",
+      "sameAs": [
+        "https://alexandrerangel.art.br/",
+        "https://alexandrerangel.art.br/bio.html"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://quasecinema.org/#site",
+      "url": "https://quasecinema.org/",
+      "name": "Quase-Cinema Lab",
+      "publisher": {
+        "@id": "https://quasecinema.org/#org"
+      },
+      "inLanguage": [
+        "pt-BR",
+        "en"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://quasecinema.org/",
+      "url": "https://quasecinema.org/",
+      "name": "Quase-Cinema Lab | Arte e Tecnologia",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://quasecinema.org/#site"
+      },
+      "about": {
+        "@id": "https://quasecinema.org/#org"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main"><span data-l="pt">Pular para o conteúdo</span><span data-l="en">Skip to content</span></a>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="../assets/logo-header-dark.png" alt="Quase-Cinema Lab" width="480" height="160"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="nav-toggle-icon" aria-hidden="true"></span><span data-l="pt">Menu</span><span data-l="en">Menu</span>
+      </button>
+      <nav class="nav" id="menu-principal" aria-label="Principal / Main">
+        <a href="index.html#servicos"><span data-l="pt">Serviços</span><span data-l="en">Services</span></a>
+        <a href="index.html#software"><span data-l="pt">Software</span><span data-l="en">Software</span></a>
+        <a href="index.html#formacao"><span data-l="pt">Formação</span><span data-l="en">Training</span></a>
+        <a href="trabalhos.html"><span data-l="pt">Projetos</span><span data-l="en">Projects</span></a>
+        <a href="sobre.html"><span data-l="pt">Sobre</span><span data-l="en">About</span></a>
+        <a class="lang" href="../index.html" data-lang-switch><span data-l="pt" aria-label="Switch to English">EN</span><span data-l="en" aria-label="Mudar para português">PT</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="home">
+    <div class="wrap">
+      <section class="hero">
+        <p class="eyebrow reveal"><span data-l="pt">lab de software, arte e tecnologia &middot; Brasília</span><span data-l="en">software, art and technology lab &middot; Brasília, Brazil</span></p>
+        <h1 class="reveal d1"><span data-l="pt">Arte e Tecnologia, do código à tela.</span><span data-l="en">Art and Technology, from code to screen.</span></h1>
+        <p class="lead reveal d2">
+          <span data-l="pt">Somos um laboratório de Brasília onde escrita, técnica e arte trabalham juntas. Criamos software e aplicativos, prestamos serviços para instituições, empresas e projetos culturais e oferecemos oficinas, cursos e treinamentos de programação criativa.</span>
+          <span data-l="en">We are a lab based in Brasília, Brazil, where writing, technique and art work together. We build software and apps, provide services for institutions, companies and cultural projects, and offer creative coding workshops, courses and training.</span>
+        </p>
+        <div class="actions reveal d3">
+          <a class="btn primary" href="mailto:rangel@quasecinema.org?subject=Projeto"><span data-l="pt">Fale sobre seu projeto</span><span data-l="en">Tell us about your project</span></a>
+          <a class="btn" href="#servicos"><span data-l="pt">Ver serviços</span><span data-l="en">See services</span></a>
+        </div>
+        <p class="mail-hint reveal d3">
+          <a href="mailto:rangel@quasecinema.org?subject=Projeto">rangel@quasecinema.org</a>
+          <button type="button" class="copy" data-copy="rangel@quasecinema.org"
+                  data-copied-label-pt="copiado!" data-copied-label-en="copied!">
+            <span data-l="pt">copiar</span><span data-l="en">copy</span>
+          </button>
+        </p>
+        <p class="hero-portfolio reveal d3">
+          <span data-l="pt">As obras artísticas de Alexandre Rangel estão no portfólio <a href="https://alexandrerangel.art.br/" target="_blank" rel="noopener">alexandrerangel.art.br &nearr;</a></span>
+          <span data-l="en">Alexandre Rangel&rsquo;s artworks are in his portfolio at <a href="https://alexandrerangel.art.br/en/" target="_blank" rel="noopener">alexandrerangel.art.br &nearr;</a></span>
+        </p>
+        <ul class="proof reveal d3" aria-label="Serviços / Services">
+          <li>
+            <img src="../assets/portfolio/quase-cinema-vj.jpg" srcset="../assets/portfolio/quase-cinema-vj-640.jpg 640w, ../assets/portfolio/quase-cinema-vj.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Interface do software audiovisual Quase-Cinema VJ" data-alt-en="Quase-Cinema VJ audiovisual software interface" width="768" height="576" decoding="async">
+            <span data-l="pt">Software audiovisual</span><span data-l="en">Audiovisual software</span>
+          </li>
+          <li>
+            <img src="../assets/portfolio/esculturas-quanticas.jpg" srcset="../assets/portfolio/esculturas-quanticas-640.jpg 640w, ../assets/portfolio/esculturas-quanticas.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Video mapping projetado no Museu Nacional da República" data-alt-en="Video mapping projected on the Museu Nacional da República" width="1200" height="675" decoding="async">
+            <span data-l="pt">Video mapping</span><span data-l="en">Video mapping</span>
+          </li>
+          <li>
+            <img src="../assets/portfolio/tocando-brasilia.jpg" srcset="../assets/portfolio/tocando-brasilia-640.jpg 640w, ../assets/portfolio/tocando-brasilia.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Instalação interativa Tocando Brasília" data-alt-en="Tocando Brasília interactive installation" width="1200" height="900" decoding="async">
+            <span data-l="pt">Instalação interativa</span><span data-l="en">Interactive installation</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="servicos" aria-labelledby="o-que">
+        <h2 id="o-que"><span data-l="pt">Serviços</span><span data-l="en">Services</span></h2>
+        <p class="muted"><span data-l="pt">Do protótipo à operação, criamos sistemas em que arte, código e audiovisual trabalham juntos.</span><span data-l="en">From prototype to operation, we create systems where art, code and audiovisual media work together.</span></p>
+        <div class="grid">
+          <article class="card card-link">
+            <h3><span data-l="pt">Software sob encomenda</span><span data-l="en">Custom software</span></h3>
+            <p><span data-l="pt">Do protótipo ao produto: web, desktop e ferramentas internas, com código limpo e entrega acompanhada.</span><span data-l="en">From prototype to product: web, desktop and internal tools, with clean code and hands-on delivery.</span></p>
+            <a class="card-more" href="#software"><span data-l="pt">Ver software</span><span data-l="en">See software</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card card-link">
+            <h3><span data-l="pt">Apps para iOS e Android</span><span data-l="en">iOS and Android apps</span></h3>
+            <p><span data-l="pt">Aplicativos como o Tecno Tarot, e apps para parceiros que querem algo bonito e bem feito.</span><span data-l="en">Apps such as Tecno Tarot, and apps for partners who want something beautiful and well made.</span></p>
+            <a class="card-more" href="#software"><span data-l="pt">Ver software</span><span data-l="en">See software</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card card-link">
+            <h3><span data-l="pt">Visuais ao vivo e instalações</span><span data-l="en">Live visuals and installations</span></h3>
+            <p><span data-l="pt">Live coding, projeção, vídeo generativo e sistemas interativos para palcos, museus e eventos.</span><span data-l="en">Live coding, projection, generative video and interactive systems for stages, museums and events.</span></p>
+            <a class="card-more" href="trabalhos.html"><span data-l="pt">Ver projetos</span><span data-l="en">See projects</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card card-link">
+            <h3><span data-l="pt">Pesquisa e ensino</span><span data-l="en">Research and teaching</span></h3>
+            <p><span data-l="pt">Oficinas, cursos e projetos de pesquisa em Arte e Tecnologia, com ferramentas próprias como o quasi-dj.</span><span data-l="en">Workshops, courses and research projects in Art and Technology, with our own tools such as quasi-dj.</span></p>
+            <a class="card-more" href="#formacao"><span data-l="pt">Ver formação</span><span data-l="en">See training</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="software" aria-labelledby="software-titulo">
+        <h2 id="software-titulo">Software</h2>
+        <p class="muted"><span data-l="pt">Criamos as ferramentas que usamos em cena, em pesquisa e em sala de aula. Algumas viram produtos, outras continuam em experimentação.</span><span data-l="en">We build the tools we use on stage, in research and in the classroom. Some become products, others remain in experimentation.</span></p>
+      <div class="tt-feature">
+        <div class="tt-feature-inner">
+          <div class="tt-feature-text">
+            <p class="eyebrow"><span data-l="pt">Aplicativo &middot; Lan&ccedil;amento em 1&ordm; de janeiro de 2027</span><span data-l="en">App &middot; Launching January 1st, 2027</span></p>
+            <h2 id="destaque-tecno-tarot">Tecno Tarot</h2>
+            <p><span data-l="pt">Um tar&ocirc; de artista criado por Alexandre Rangel e pelo Quase-Cinema Lab: um aplicativo gratuito e offline para iOS, Android, Mac e Windows, com cartas em paralaxe 3D e m&uacute;sica ambiente infinita em constante transforma&ccedil;&atilde;o, em 30 idiomas.</span><span data-l="en">An artist's tarot created by Alexandre Rangel and Quase-Cinema Lab: a free, offline app for iOS, Android, Mac and Windows, with 3D parallax cards and ever-changing infinite ambient music, in 30 languages.</span></p>
+            <div class="actions">
+              <a class="btn primary" data-l="pt" href="https://tecnotarot.com/pt-br/" target="_blank" rel="noopener">Visitar tecnotarot.com</a>
+              <a class="btn primary" data-l="en" href="https://tecnotarot.com/" target="_blank" rel="noopener">Visit tecnotarot.com</a>
+              <a class="btn" href="tecno-tarot.html"><span data-l="pt">Conhecer o Tecno Tarot</span><span data-l="en">Discover Tecno Tarot</span></a>
+            </div>
+          </div>
+          <a class="tt-feature-cards" href="tecno-tarot.html" aria-label="Tecno Tarot">
+            <img src="../assets/tecno-tarot/bauhaus.webp" srcset="../assets/tecno-tarot/bauhaus-400.webp 400w, ../assets/tecno-tarot/bauhaus.webp 600w" sizes="(min-width: 48rem) 150px, 28vw" width="600" height="1028" alt="Carta do Baralho Bauhaus no Tecno Tarot" data-alt-en="Card from the Bauhaus Deck in Tecno Tarot" decoding="async">
+            <img src="../assets/tecno-tarot/gaia.webp" srcset="../assets/tecno-tarot/gaia-400.webp 400w, ../assets/tecno-tarot/gaia.webp 600w" sizes="(min-width: 48rem) 150px, 28vw" width="600" height="1028" alt="Carta do baralho Deusas de Gaia no Tecno Tarot" data-alt-en="Card from the Goddesses of Gaia deck in Tecno Tarot" decoding="async">
+            <img src="../assets/tecno-tarot/japanese.webp" srcset="../assets/tecno-tarot/japanese-400.webp 400w, ../assets/tecno-tarot/japanese.webp 600w" sizes="(min-width: 48rem) 150px, 28vw" width="600" height="1028" alt="Carta do Baralho Japon&ecirc;s no Tecno Tarot" data-alt-en="Card from the Japanese Deck in Tecno Tarot" decoding="async">
+          </a>
+        </div>
+      </div>
+        <div class="grid grid-3">
+          <article class="card card-link">
+            <h3>Quase-Cinema</h3>
+            <p><span data-l="pt">Software livre de vídeo ao vivo. A ferramenta que deu nome ao lab.</span><span data-l="en">Free software for live video. The tool that gave the lab its name.</span></p>
+            <a class="card-more" href="trabalhos.html#quase-cinema-vj"><span data-l="pt">Sobre o software</span><span data-l="en">About the software</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card card-link">
+            <h3>quasi-dj</h3>
+            <p><span data-l="pt">Ferramenta própria do lab, usada em pesquisa e ensino de programação criativa.</span><span data-l="en">A tool developed by the lab, used in creative coding research and teaching.</span></p>
+            <a class="card-more" href="sobre.html"><span data-l="pt">Sobre o lab</span><span data-l="en">About the lab</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card card-link">
+            <h3>DataDojo</h3>
+            <p><span data-l="pt">Aplicativo web do lab para análise qualitativa de dados.</span><span data-l="en">A web app by the lab for qualitative data analysis.</span></p>
+            <a class="card-more" href="../apps/datadojo/"><span data-l="pt">Abrir o DataDojo</span><span data-l="en">Open DataDojo</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="formacao" aria-labelledby="formacao-titulo">
+        <h2 id="formacao-titulo"><span data-l="pt">Formação</span><span data-l="en">Training</span></h2>
+        <p class="muted"><span data-l="pt">Oficinas, cursos, treinamentos e palestras de programação criativa, música com código e visuais em tempo real para escolas, universidades, instituições culturais e equipes. O programa é ajustado ao público e ao contexto.</span><span data-l="en">Creative coding, music with code and real-time visuals workshops, courses, training and talks for schools, universities, cultural institutions and teams. Each program is adapted to its audience and context.</span></p>
+        <div class="grid grid-3">
+          <article class="card card-link">
+            <h3>CODE MUZIK</h3>
+            <p><span data-l="pt">Oficinas de música com código, com Sonic Pi.</span><span data-l="en">Music-creation-with-code workshops using Sonic Pi.</span></p>
+            <a class="card-more" href="trabalhos.html#code-muzik"><span data-l="pt">Ver o projeto</span><span data-l="en">See the project</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card card-link">
+            <h3><span data-l="pt">Curso Criatividade Audiovisual: Hydra</span><span data-l="en">Audiovisual Creativity course: Hydra</span></h3>
+            <p><span data-l="pt">Curso online de visuais em tempo real com Hydra.</span><span data-l="en">Online course on real-time visuals with Hydra.</span></p>
+            <a class="card-more" href="trabalhos.html#curso-hydra"><span data-l="pt">Ver o curso</span><span data-l="en">See the course</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="card card-link">
+            <h3><span data-l="pt">Palestras e pesquisa</span><span data-l="en">Talks and research</span></h3>
+            <p><span data-l="pt">Palestras e projetos de pesquisa em Arte e Tecnologia, a partir da pesquisa de doutorado de Alexandre Rangel.</span><span data-l="en">Talks and research projects in Art and Technology, drawing on Alexandre Rangel&rsquo;s doctoral research.</span></p>
+            <a class="card-more" href="trabalhos.html#phd-tese"><span data-l="pt">Ver a pesquisa</span><span data-l="en">See the research</span> <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+        <p class="actions section-cta"><a class="btn" href="mailto:rangel@quasecinema.org?subject=Oficina"><span data-l="pt">Solicitar uma oficina</span><span data-l="en">Request a workshop</span></a></p>
+      </section>
+
+      <section class="section" aria-labelledby="trabalhos">
+        <h2 id="trabalhos"><span data-l="pt">Projetos</span><span data-l="en">Projects</span></h2>
+        <p class="muted"><span data-l="pt">Software livre, projeção mapeada, instalações interativas e audiovisual, criados por Alexandre Rangel e pelo lab desde 2007.</span><span data-l="en">Free software, projection mapping, interactive installations and audiovisual works, created by Alexandre Rangel and the lab since 2007.</span></p>
+        <div class="works works-teaser">
+        <article class="work" id="entrecodigos">
+          <figure class="work-media"><img src="../assets/portfolio/pesadelo-colonial.jpg" srcset="../assets/portfolio/pesadelo-colonial-640.jpg 640w, ../assets/portfolio/pesadelo-colonial.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Pesadelo Colonial, obra de Alexandre Rangel apresentada na exposição Entrecódigos" data-alt-en="Pesadelo Colonial, a work by Alexandre Rangel shown in the Entrecódigos exhibition" width="1200" height="675" loading="lazy" decoding="async"></figure>
+          <div class="work-body">
+            <p class="work-meta"><span data-l="pt">Exposição</span><span data-l="en">Exhibition</span> &middot; <span class="work-year">2026</span></p>
+            <h3><span data-l="pt">Entrecódigos: imaginação e realidade na era da IA</span><span data-l="en">Entrecódigos: imagination and reality in the age of AI</span></h3>
+            <p><span data-l="pt">Exposição "Entrecódigos: imaginação e realidade na era da IA", no Itaú Cultural, São Paulo. A mostra reúne 27 obras de 30 artistas brasileiros e internacionais, entre instalações interativas, esculturas, fotografias e vídeos, explorando como a inteligência artificial e os sistemas computacionais atravessam os processos de criação artística e nossa percepção do mundo. Alexandre Rangel participa da exposição com a obra <a href="https://alexandrerangel.art.br/pesadelo-colonial.html" target="_blank" rel="noopener">Pesadelo Colonial</a>.</span><span data-l="en">Exhibition "Entrecódigos: imaginação e realidade na era da IA", at Itaú Cultural, São Paulo. The show brings together 27 works by 30 Brazilian and international artists, including interactive installations, sculptures, photographs and videos, exploring how artificial intelligence and computational systems run through the processes of artistic creation and our perception of the world. Alexandre Rangel takes part in the exhibition with the work <a href="https://alexandrerangel.art.br/pesadelo-colonial.html" target="_blank" rel="noopener">Pesadelo Colonial</a>.</span></p>
+            <button class="work-open" type="button" data-obra><span data-l="pt">Ver detalhes</span><span data-l="en">See details</span></button>
+            <a class="work-link work-stretch" href="https://youtu.be/m-WBh08u5wg" target="_blank" rel="noopener" data-dialog-pt="Assistir ao vídeo no YouTube" data-dialog-en="Watch the video on YouTube"><span data-l="pt">Assistir ao vídeo no YouTube &nearr;</span><span data-l="en">Watch the video on YouTube &nearr;</span><span class="visually-hidden"> (Entrecódigos)</span></a>
+          </div>
+        </article>
+        <article class="work" id="quase-cinema-vj">
+          <figure class="work-media"><img src="../assets/portfolio/quase-cinema-vj.jpg" srcset="../assets/portfolio/quase-cinema-vj-640.jpg 640w, ../assets/portfolio/quase-cinema-vj.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Interface do software Quase-Cinema VJ" data-alt-en="Quase-Cinema VJ software interface" width="768" height="576" loading="lazy" decoding="async"></figure>
+          <div class="work-body">
+            <p class="work-meta"><span data-l="pt">Software livre</span><span data-l="en">Free software</span> &middot; <span class="work-year">2007</span></p>
+            <h3>Quase-Cinema VJ software</h3>
+            <p><span data-l="pt">Software livre de vídeo ao vivo. A ferramenta que deu nome ao lab.</span><span data-l="en">Free live video software. The tool that gave the lab its name.</span></p>
+            <button class="work-open" type="button" data-obra><span data-l="pt">Ver detalhes</span><span data-l="en">See details</span></button>
+            <a class="work-link work-stretch" href="https://alexandrerangel.art.br/quase-cinema.html" target="_blank" rel="noopener"><span data-l="pt">Obra completa &nearr;</span><span data-l="en">Full work &nearr;</span><span class="visually-hidden"> (Quase-Cinema VJ software)</span></a>
+          </div>
+        </article>
+        <article class="work" id="esculturas-quanticas">
+          <figure class="work-media"><img src="../assets/portfolio/esculturas-quanticas.jpg" srcset="../assets/portfolio/esculturas-quanticas-640.jpg 640w, ../assets/portfolio/esculturas-quanticas.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Projeção das Esculturas Quânticas" data-alt-en="Projection of Esculturas Quânticas (Quantum Sculptures)" width="1200" height="675" loading="lazy" decoding="async"></figure>
+          <div class="work-body">
+            <p class="work-meta"><span data-l="pt">Video mapping interativo</span><span data-l="en">Interactive video mapping</span> &middot; <span class="work-year"><span data-l="pt">desde 2019</span><span data-l="en">since 2019</span></span></p>
+            <h3><span data-l="pt">Esculturas Quânticas</span><span data-l="en">Quantum Sculptures</span></h3>
+            <p><span data-l="pt">Video mapping interativo; versão recente em cables.gl. Museu Nacional e Fiesp / SESI.</span><span data-l="en">Interactive video mapping; latest version in cables.gl. Museu Nacional and Fiesp / SESI.</span></p>
+            <button class="work-open" type="button" data-obra><span data-l="pt">Ver detalhes</span><span data-l="en">See details</span></button>
+            <a class="work-link work-stretch" href="https://alexandrerangel.art.br/esculturas-quanticas.html" target="_blank" rel="noopener"><span data-l="pt">Obra completa &nearr;</span><span data-l="en">Full work &nearr;</span><span class="visually-hidden"> (Esculturas Quânticas)</span></a>
+          </div>
+        </article>
+        <article class="work" id="tocando-brasilia">
+          <figure class="work-media"><img src="../assets/portfolio/tocando-brasilia.jpg" srcset="../assets/portfolio/tocando-brasilia-640.jpg 640w, ../assets/portfolio/tocando-brasilia.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Público interagindo com Tocando Brasília" data-alt-en="Audience interacting with Tocando Brasília (Playing Brasília)" width="1200" height="900" loading="lazy" decoding="async"></figure>
+          <div class="work-body">
+            <p class="work-meta"><span data-l="pt">Software interativo</span><span data-l="en">Interactive software</span> &middot; <span class="work-year">2019</span></p>
+            <h3><span data-l="pt">Tocando Brasília</span><span data-l="en">Playing Brasília</span></h3>
+            <p><span data-l="pt">Software interativo em que o público toca a cidade como uma partitura.</span><span data-l="en">Interactive software that lets the audience play the city like a musical score.</span></p>
+            <button class="work-open" type="button" data-obra><span data-l="pt">Ver detalhes</span><span data-l="en">See details</span></button>
+            <a class="work-link work-stretch" href="https://alexandrerangel.art.br/tocandobrasilia.html" target="_blank" rel="noopener"><span data-l="pt">Obra completa &nearr;</span><span data-l="en">Full work &nearr;</span><span class="visually-hidden"> (Tocando Brasília)</span></a>
+          </div>
+        </article>
+        <article class="work" id="earth-affection">
+          <figure class="work-media"><img src="../assets/portfolio/earth-affection.jpg" srcset="../assets/portfolio/earth-affection-640.jpg 640w, ../assets/portfolio/earth-affection.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Cena de Earth Affection" data-alt-en="Scene from Earth Affection" width="1200" height="900" loading="lazy" decoding="async"></figure>
+          <div class="work-body">
+            <p class="work-meta"><span data-l="pt">Arte e Tecnologia</span><span data-l="en">Art and Technology</span> &middot; <span class="work-year">2026</span></p>
+            <h3>Earth Affection</h3>
+            <p><span data-l="pt">Com Joana Mostafa e Will Lopes: corpo, máquina e modelos generativos.</span><span data-l="en">With Joana Mostafa and Will Lopes: body, machine and generative models.</span></p>
+            <button class="work-open" type="button" data-obra><span data-l="pt">Ver detalhes</span><span data-l="en">See details</span></button>
+            <a class="work-link work-stretch" href="https://alexandrerangel.art.br/earth-affection.html" target="_blank" rel="noopener"><span data-l="pt">Obra completa &nearr;</span><span data-l="en">Full work &nearr;</span><span class="visually-hidden"> (Earth Affection)</span></a>
+          </div>
+        </article>
+        <article class="work" id="tecno-tarot">
+          <figure class="work-media"><img src="../assets/portfolio/tecno-tarot.jpg" srcset="../assets/portfolio/tecno-tarot-640.jpg 640w, ../assets/portfolio/tecno-tarot.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Carta do app Tecno Tarot" data-alt-en="Card from the Tecno Tarot app" width="1200" height="900" loading="lazy" decoding="async"></figure>
+          <div class="work-body">
+            <p class="work-meta"><span data-l="pt">Aplicativo</span><span data-l="en">App</span> &middot; <span class="work-year">2027</span></p>
+            <h3>Tecno Tarot</h3>
+            <p><span data-l="pt">Tarô de artista de Alexandre Rangel e do Quase-Cinema Lab: app gratuito e offline com cartas em paralaxe 3D e música ambiente infinita, em 30 idiomas.</span><span data-l="en">Artist's tarot by Alexandre Rangel and Quase-Cinema Lab: a free offline app with 3D parallax cards and endless ambient music, in 30 languages.</span></p>
+            <button class="work-open" type="button" data-obra><span data-l="pt">Ver detalhes</span><span data-l="en">See details</span></button>
+            <a class="work-link work-stretch" href="tecno-tarot.html" data-dialog-pt="Conhecer o Tecno Tarot" data-dialog-en="Discover Tecno Tarot"><span data-l="pt">Conhecer o Tecno Tarot</span><span data-l="en">Discover Tecno Tarot</span><span class="visually-hidden"> (Tecno Tarot)</span></a>
+            <a class="work-link" data-l="pt" href="https://tecnotarot.com/pt-br/" target="_blank" rel="noopener">Site do Tecno Tarot: tecnotarot.com &nearr;</a>
+            <a class="work-link" data-l="en" href="https://tecnotarot.com/" target="_blank" rel="noopener">Tecno Tarot website: tecnotarot.com &nearr;</a>
+          </div>
+        </article>
+        <article class="work" id="respiracao-da-arvore">
+          <figure class="work-media"><img src="../assets/portfolio/respiracao-da-arvore.jpg" srcset="../assets/portfolio/respiracao-da-arvore-640.jpg 640w, ../assets/portfolio/respiracao-da-arvore.jpg 1200w" sizes="(min-width: 68rem) 30vw, (min-width: 44rem) 45vw, 92vw" alt="Visual de Respiração da Árvore" data-alt-en="Visual from Respiração da Árvore (Tree Respiration)" width="1200" height="675" loading="lazy" decoding="async"></figure>
+          <div class="work-body">
+            <p class="work-meta"><span data-l="pt">Live coding</span><span data-l="en">Live coding</span> &middot; <span class="work-year">2025</span></p>
+            <h3><span data-l="pt">Respiração da Árvore</span><span data-l="en">Tree Respiration</span></h3>
+            <p><span data-l="pt">Live coding na interseção entre inteligência artificial e Strudel.</span><span data-l="en">Live coding at the intersection of artificial intelligence and Strudel.</span></p>
+            <button class="work-open" type="button" data-obra><span data-l="pt">Ver detalhes</span><span data-l="en">See details</span></button>
+            <a class="work-link work-stretch" href="https://alexandrerangel.art.br/strudel.html" target="_blank" rel="noopener"><span data-l="pt">Obra completa &nearr;</span><span data-l="en">Full work &nearr;</span><span class="visually-hidden"> (Respiração da Árvore)</span></a>
+          </div>
+        </article>
+        </div>
+        <p class="actions section-cta"><a class="btn" href="trabalhos.html"><span data-l="pt">Todos os projetos</span><span data-l="en">All projects</span></a></p>
+      </section>
+
+
+      <section class="section" aria-labelledby="contato">
+        <h2 id="contato"><span data-l="pt">Vamos conversar</span><span data-l="en">Let&rsquo;s talk</span></h2>
+        <p class="muted">
+          <span data-l="pt">Projetos e parcerias: <a href="mailto:rangel@quasecinema.org">rangel@quasecinema.org</a>. Suporte aos apps: <a href="suporte.html">página de suporte</a>.</span>
+          <span data-l="en">Projects and partnerships: <a href="mailto:rangel@quasecinema.org">rangel@quasecinema.org</a>. App support: <a href="suporte.html">support page</a>.</span>
+        </p>
+      </section>
+
+      <section class="section author" aria-labelledby="autoria">
+        <img class="author-mark" src="../assets/logo-mark-dark.png" alt="" width="512" height="512" loading="lazy" decoding="async">
+        <div>
+          <h2 id="autoria"><span data-l="pt">Escrita, técnica e arte</span><span data-l="en">Writing, technique and art</span></h2>
+          <p>
+            <span data-l="pt">O Quase-Cinema Lab é conduzido por Alexandre Rangel, artista multimídia, desenvolvedor de software e autor em Arte e Tecnologia. Doutor em Arte e Tecnologia pela Universidade de Brasília (UnB), com tese sobre o artista como desenvolvedor de sistemas computacionais.</span>
+            <span data-l="en">Quase-Cinema Lab is led by Alexandre Rangel, a multimedia artist, software developer and author in Art and Technology. He holds a PhD in Art and Technology from the University of Brasília (UnB), with a thesis on the artist as a developer of computational systems.</span>
+          </p>
+          <p>
+            <span data-l="pt">A literatura e a escrita atravessam o trabalho do lab: roteiro, poesia, ensaio e o próprio código, lido como texto. Cada projeto nasce desse diálogo entre palavra, técnica e prática artística.</span>
+            <span data-l="en">Literature and writing run through the lab&rsquo;s work: scripts, poetry, essays and code itself, read as text. Every project grows out of this dialogue between words, technique and artistic practice.</span>
+          </p>
+          <p class="muted">
+            <span data-l="pt">Sites: <a href="https://quasecinema.org">quasecinema.org</a> e <a href="https://alexandrerangel.art.br" target="_blank" rel="noopener">alexandrerangel.art.br</a>.</span>
+            <span data-l="en">Websites: <a href="https://quasecinema.org">quasecinema.org</a> and <a href="https://alexandrerangel.art.br" target="_blank" rel="noopener">alexandrerangel.art.br</a>.</span>
+          </p>
+          <div class="actions">
+            <a class="btn" href="https://alexandrerangel.art.br/bio.html" target="_blank" rel="noopener"><span data-l="pt">Bio de Alexandre Rangel</span><span data-l="en">Alexandre Rangel&rsquo;s bio</span></a>
+            <a class="btn" href="sobre.html"><span data-l="pt">Sobre o lab</span><span data-l="en">About the lab</span></a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span data-year>2026</span> Quase-Cinema Lab LTDA &middot; CNPJ 17.271.857/0001-49 &middot; Brasília/DF</p>
+      <p><a href="https://quasecinema.org">quasecinema.org</a> &middot; <a href="https://alexandrerangel.art.br" target="_blank" rel="noopener">alexandrerangel.art.br</a> &middot; <a href="mailto:rangel@quasecinema.org">rangel@quasecinema.org</a> &middot; <a href="suporte.html"><span data-l="pt">Suporte</span><span data-l="en">Support</span></a> &middot; <a href="privacidade.html"><span data-l="pt">Privacidade</span><span data-l="en">Privacy</span></a></p>
+      <p class="footer-eco">
+        <span data-l="pt">Ecossistema: <a href="https://alexandrerangel.art.br/" target="_blank" rel="noopener">alexandrerangel.art.br</a> &middot; <a href="https://tecnotarot.com/pt-br/" target="_blank" rel="noopener">Tecno Tarot (tecnotarot.com)</a> &middot; <a href="https://www.youtube.com/@quasecinemalab" target="_blank" rel="noopener">YouTube @quasecinemalab</a></span>
+        <span data-l="en">Ecosystem: <a href="https://alexandrerangel.art.br/en/" target="_blank" rel="noopener">alexandrerangel.art.br</a> &middot; <a href="https://tecnotarot.com/" target="_blank" rel="noopener">Tecno Tarot (tecnotarot.com)</a> &middot; <a href="https://www.youtube.com/@quasecinemalab" target="_blank" rel="noopener">YouTube @quasecinemalab</a></span>
+      </p>
+    </div>
+  </footer>
+  <dialog id="obra" class="obra" aria-labelledby="obra-titulo">
+    <button type="button" class="obra-close" data-obra-close aria-label="Fechar / Close">&#10005;</button>
+    <div class="obra-inner">
+      <figure class="obra-media"><img id="obra-img" alt="" width="1200" height="675" decoding="async"></figure>
+      <div class="obra-body">
+        <p class="work-meta" id="obra-meta"></p>
+        <h2 id="obra-titulo"></h2>
+        <p id="obra-desc"></p>
+        <a class="btn obra-link" id="obra-link" href="#" target="_blank" rel="noopener"><span data-l="pt">Obra completa em alexandrerangel.art.br</span><span data-l="en">Full work on alexandrerangel.art.br</span></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

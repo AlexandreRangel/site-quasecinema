@@ -1,12 +1,16 @@
 /* Quase-Cinema Lab - site v2
-   i18n: Portuguese default, English via ?lang=en
+   i18n: Portuguese default, English on /en/ pages (?lang=en redirects to /en/)
    Motion: light canvas background, static when prefers-reduced-motion */
 (function () {
   'use strict';
 
+  document.documentElement.classList.add('js');
+
   var root = document.documentElement;
   var params = new URLSearchParams(location.search);
-  var lang = params.get('lang') === 'en' ? 'en' : 'pt';
+  // Ingles: paginas em /en/ (ou 404 servida sob /en/); ?lang=en continua aceito por compatibilidade
+  var inEnPath = /\/en(\/|$)/.test(location.pathname);
+  var lang = (inEnPath || params.get('lang') === 'en') ? 'en' : 'pt';
 
   // Language state (head snippet already sets the class early to avoid flash)
   root.classList.toggle('en', lang === 'en');
@@ -14,18 +18,6 @@
 
   var title = root.getAttribute('data-title-' + lang);
   if (title) document.title = title;
-  // A6: em ?lang=en a canonical (e og:url) aponta para a propria versao em ingles, coerente com o hreflang
-  if (lang === 'en') {
-    var canon = document.querySelector('link[rel="canonical"]');
-    if (canon) {
-      var cu = new URL(canon.href);
-      cu.searchParams.set('lang', 'en');
-      canon.href = cu.href;
-      var ogUrl = document.querySelector('meta[property="og:url"]');
-      if (ogUrl) ogUrl.setAttribute('content', cu.href);
-    }
-  }
-
   var desc = root.getAttribute('data-desc-' + lang);
   var meta = document.querySelector('meta[name="description"]');
   if (desc && meta) meta.setAttribute('content', desc);
@@ -40,19 +32,11 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    // Keep language across internal links
-    if (lang === 'en') {
-      document.querySelectorAll('a[href]').forEach(function (a) {
-        var h = a.getAttribute('href');
-        if (!h || /^(mailto:|tel:|#|https?:)/.test(h) || a.hasAttribute('data-lang-switch')) return;
-        a.setAttribute('href', withLang(h, 'en'));
-      });
-    }
     // Language switch
     document.querySelectorAll('[data-lang-switch]').forEach(function (a) {
       var target = lang === 'en' ? 'pt' : 'en';
-      a.setAttribute('href', withLang(location.href, target));
       a.setAttribute('hreflang', target === 'en' ? 'en' : 'pt-BR');
+      if (location.hash && a.getAttribute('href').indexOf('#') < 0) a.setAttribute('href', a.getAttribute('href') + location.hash);
     });
     // Image alt text in English
     if (lang === 'en') {
@@ -64,10 +48,31 @@
     document.querySelectorAll('[data-year]').forEach(function (el) {
       el.textContent = String(new Date().getFullYear());
     });
+    initNav();
     initCopy();
     initWorkDialog();
     initBackground();
   });
+
+  // Menu compacto no celular/tablet
+  function initNav() {
+    var btn = document.querySelector('.nav-toggle');
+    var nav = document.getElementById('menu-principal');
+    if (!btn || !nav) return;
+    function setOpen(open) {
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      nav.classList.toggle('is-open', open);
+    }
+    btn.addEventListener('click', function () {
+      setOpen(btn.getAttribute('aria-expanded') !== 'true');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { setOpen(false); btn.focus(); }
+    });
+  }
 
   // Copiar e-mail para a área de transferência
   function initCopy() {
