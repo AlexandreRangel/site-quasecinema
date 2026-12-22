@@ -99,6 +99,9 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .lang:hover { border-color: var(--accent); }
 
+/* Links longos quebram em telas estreitas (evita overflow horizontal) */
+main a { overflow-wrap: anywhere; }
+
 /* Main */
 main { flex: 1; padding: clamp(2rem, 8vh, 6rem) 0 4rem; }
 .hero { min-height: 58vh; display: flex; flex-direction: column; justify-content: center; }
@@ -219,7 +222,8 @@ details p { color: var(--muted); margin: .75rem 0 0; }
   .nav { flex-wrap: nowrap; width: 100%; justify-content: space-between; gap: .25rem .4rem; }
   .nav a { padding: .6rem .25rem; font-size: .88rem; }
   .nav .lang { padding: .15rem .55rem !important; }
-  .nav a[href="privacidade.html"] { display: none; }
+  .nav a[href="privacidade.html"], .nav a[href^="privacidade.html?"],
+  .nav a[href="/privacidade.html"], .nav a[href^="/privacidade.html?"] { display: none; }
   .facts { grid-template-columns: 1fr; gap: .1rem; }
   .facts dd { margin-bottom: .75rem; }
   .author { grid-template-columns: 1fr; }

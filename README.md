@@ -2,7 +2,7 @@
 
 Site institucional estático da **Quase-Cinema Lab** (Quase-Cinema Lab LTDA). HTML, CSS e JS puros, sem build.
 
-Preview (GitHub Pages): https://alexandrerangel.github.io/site-quasecinema/
+Site publicado: https://quasecinema.org/ (domínio próprio no GitHub Pages; o endereço antigo https://alexandrerangel.github.io/site-quasecinema/ redireciona para ele).
 
 ## Páginas
 
@@ -10,7 +10,8 @@ Preview (GitHub Pages): https://alexandrerangel.github.io/site-quasecinema/
 |---|---|
 | `index.html` | Home: Arte e Tecnologia, serviços, prévia dos trabalhos, autoria (Alexandre Rangel) |
 | `sobre.html` | Empresa e autoria: missão (literatura, técnica e arte), Alexandre Rangel, links para quasecinema.org, alexandrerangel.art.br e bio, dados da empresa |
-| `trabalhos.html` | Portfólio: 10 trabalhos com imagem, título, ano e texto curto, com links para as páginas das obras em alexandrerangel.art.br |
+| `trabalhos.html` | Portfólio: 15 trabalhos com imagem, título, ano e texto curto, com links para as páginas das obras em alexandrerangel.art.br |
+| `tecno-tarot.html` | Visão geral do app Tecno Tarot, com link para tecnotarot.com |
 | `suporte.html` | Suporte e FAQ do Tecno Tarot e apps (Support URL para as lojas) |
 | `privacidade.html` | Política de Privacidade PT + EN (Privacy Policy URL para as lojas) |
 
@@ -21,7 +22,7 @@ Arquivos compartilhados: `css/site.css`, `js/site.js` (i18n, fundo animado em ca
 ## SEO
 
 - OG/Twitter com `assets/og-image.png` (1200x630), `hreflang` PT/EN e x-default (`?lang=en`) em todas as páginas.
-- JSON-LD (`Organization` + `Person` + `WebSite` + nó da página) no `<head>`; `trabalhos.html` traz `CollectionPage` com `ItemList` dos 13 destaques.
+- JSON-LD (`Organization` + `Person` + `WebSite` + nó da página) no `<head>`; `trabalhos.html` traz `CollectionPage` com `ItemList` dos 15 destaques.
 - `sitemap.xml` é gerado por `python scripts/sitemap.py`, que usa a data do último commit de cada página como `lastmod`. Rode antes de publicar quando alguma página mudar.
 
 ## Rodar localmente
@@ -33,20 +34,17 @@ python3 -m http.server 8000
 
 ## Publicar no GitHub Pages
 
-1. Settings > Pages.
-2. Source: *Deploy from a branch*. Branch: `main`, pasta `/ (root)`.
-3. Salvar. Em 1 ou 2 minutos o site aparece em https://alexandrerangel.github.io/site-quasecinema/
+1. Antes de publicar, rodar `python scripts/sitemap.py` para atualizar o `lastmod` do `sitemap.xml`.
+2. Commit e push na branch `main`.
+3. O GitHub Pages (Settings > Pages: *Deploy from a branch*, `main`, pasta `/ (root)`) publica em 1 ou 2 minutos em https://quasecinema.org/.
 
 GitHub Pages também serve as páginas sem extensão (`/suporte`, `/privacidade`).
 
-## Domínio quasecinema.org (depois, só com aprovação do Alexandre)
+## Domínio quasecinema.org
 
-O domínio custom **não** está configurado e este repo **não** tem arquivo `CNAME`. Quando houver aprovação:
+O domínio próprio **está configurado**: o repo tem o arquivo `CNAME` com `quasecinema.org`, e o site é servido em https://quasecinema.org/ com HTTPS. Mudanças de DNS ou de domínio só com aprovação do Alexandre.
 
-1. No DNS de quasecinema.org, criar registros `A` do apex para 185.199.108.153, 185.199.109.153, 185.199.110.153 e 185.199.111.153 (e `AAAA` se desejar), e `CNAME` de `www` para `alexandrerangel.github.io`.
-2. Em Settings > Pages > Custom domain, informar `quasecinema.org` (isso cria o arquivo `CNAME`) e ativar *Enforce HTTPS*.
-3. Trocar as URLs de `sitemap.xml` e `robots.txt` para `https://quasecinema.org/`.
-4. URLs finais para as lojas: `https://quasecinema.org/suporte` e `https://quasecinema.org/privacidade`.
+URLs para as lojas: `https://quasecinema.org/suporte` e `https://quasecinema.org/privacidade`.
 
 Atenção: se o e-mail do domínio usa registros MX, não alterá-los ao mexer no DNS.
 

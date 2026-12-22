@@ -14,6 +14,18 @@
 
   var title = root.getAttribute('data-title-' + lang);
   if (title) document.title = title;
+  // A6: em ?lang=en a canonical (e og:url) aponta para a propria versao em ingles, coerente com o hreflang
+  if (lang === 'en') {
+    var canon = document.querySelector('link[rel="canonical"]');
+    if (canon) {
+      var cu = new URL(canon.href);
+      cu.searchParams.set('lang', 'en');
+      canon.href = cu.href;
+      var ogUrl = document.querySelector('meta[property="og:url"]');
+      if (ogUrl) ogUrl.setAttribute('content', cu.href);
+    }
+  }
+
   var desc = root.getAttribute('data-desc-' + lang);
   var meta = document.querySelector('meta[name="description"]');
   if (desc && meta) meta.setAttribute('content', desc);
