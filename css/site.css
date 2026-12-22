@@ -205,6 +205,9 @@ details p { color: var(--muted); margin: .75rem 0 0; }
 .site-footer p { margin: 0; }
 .site-footer a { color: var(--muted); }
 .site-footer a:hover { color: var(--accent); }
+/* Cartao 2: linha discreta do ecossistema, abaixo das duas colunas do rodape */
+.site-footer .footer-eco { flex: 1 0 100%; font-size: .82rem; }
+.site-footer .footer-eco a { white-space: nowrap; }
 
 /* Gentle entrance */
 .reveal { animation: rise .9s cubic-bezier(.2, .7, .2, 1) both; }
@@ -273,10 +276,14 @@ details p { color: var(--muted); margin: .75rem 0 0; }
 .consent .btn { padding: .4rem 1rem; font-size: .85rem; cursor: pointer; background: none; font-family: inherit; }
 .consent-policy { font-size: .82rem; }
 body.consent-open { padding-bottom: 6.5rem; }
-@media (max-width: 34rem) {
-  .consent { justify-content: flex-start; padding: .75rem 1rem; }
-  .consent-text { font-size: .82rem; }
-  body.consent-open { padding-bottom: 9rem; }
+/* Cartao 2: no celular (<= 640px) o aviso vira uma faixa compacta de duas linhas */
+@media (max-width: 40rem) {
+  .consent { justify-content: flex-start; gap: .3rem .75rem; padding: .45rem .9rem; }
+  .consent-text { font-size: .8rem; line-height: 1.35; }
+  .consent-actions { gap: .35rem .6rem; }
+  .consent .btn { padding: .15rem .75rem; font-size: .8rem; min-height: 1.75rem; }
+  .consent-policy { font-size: .78rem; padding: .3rem 0; }
+  body.consent-open { padding-bottom: 7rem; }
 }
 
 /* Prova visual na primeira dobra (home) */
